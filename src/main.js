@@ -14,3 +14,10 @@
       <p>Текст</p>
   </li>
 */
+
+import { onDeleteTask, onTaskFormSubmit } from "./js/handlers";
+import { refs } from "./js/refs";
+
+refs.taskForm.addEventListener('submit', onTaskFormSubmit)
+
+refs.taskList.addEventListener('click', onDeleteTask);
